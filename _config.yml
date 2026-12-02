@@ -57,9 +57,6 @@ webmaster_verifications:
   baidu: # fill in your Baidu verification code
   facebook: # fill in your Facebook verification code
 
-# API key for Movies and TV shows info
-tmdb_api_key: a528f6c1cf4b4e138cbdbcf1c590d934
-
 # ↑ --------------------------
 # The end of `jekyll-seo-tag` settings
 
@@ -68,7 +65,7 @@ analytics:
   google:
     id: # fill in your Google Analytics ID
   goatcounter:
-    id: https://arjunjadeja.goatcounter.com/count # fill in your GoatCounter ID
+    id: arjunjadeja # site code; Chirpy builds https://<id>.goatcounter.com/count
   umami:
     id: # fill in your Umami ID
     domain: # fill in your Umami domain
